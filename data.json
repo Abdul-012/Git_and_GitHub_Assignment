@@ -2,5 +2,6 @@
     "project": "Git and GitHub Assignment",
     "developer": "Abdul-012",
     "technology": "Flask",
-    "message": "Welcome to my DevOps assignment"
+    "message": "Updated JSON directly from main branch",
+    "status": "Main Update"
 }
