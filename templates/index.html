@@ -1,15 +1,42 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Flask Project</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>My To-Do Application</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
 </head>
+
 <body>
+
     <div class="container">
-        <h1>Git and GitHub Assignment</h1>
-        <h2>Welcome, Abdul-012!</h2>
-        <p>My Flask application is running successfully.</p>
-        <a href="/api">View API Data</a>
+
+        <h1>My To-Do Application</h1>
+        <p>Manage your daily tasks easily.</p>
+
+        <form action="/submittodoitem" method="POST">
+
+            <label>Item Name</label>
+            <input
+                type="text"
+                name="itemName"
+                placeholder="Enter item name"
+                required
+            >
+
+            <label>Item Description</label>
+            <textarea
+                name="itemDescription"
+                placeholder="Enter item description"
+                required
+            ></textarea>
+
+            <button type="submit">Submit To-Do</button>
+
+        </form>
+
+        <p><a href="/api">View API Data</a></p>
+
     </div>
+
 </body>
 </html>
